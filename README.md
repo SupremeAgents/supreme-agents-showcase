@@ -88,4 +88,3 @@ The first public WebGL target in the design is a free browser portal; Android is
 
 Agent Hub is in daily use by a solo maker and Grok Bot. GetAway 0.2.0 has been playtested on an Android device. Source code is not in this repository and is not being opened here.
 
-<!-- TODO: contact or X link -->
