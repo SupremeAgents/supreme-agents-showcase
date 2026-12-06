@@ -88,3 +88,4 @@ GetAway は、縦画面（9:16）のカーチェイス強盗ゲームです。�
 
 Agent Hub は、制作者と Grok Bot の日常の作業で使っています。GetAway 0.2.0 は Android 実機でプレイテスト済みです。ソースコードはこのリポジトリにはなく、ここで公開する予定もありません。
 
+制作：Arase（[@Arase2201](https://x.com/Arase2201)）と Grok Bot
