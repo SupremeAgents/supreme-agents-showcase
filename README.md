@@ -10,6 +10,10 @@ The implementation repositories stay private. This repository is a public showca
 
 ```mermaid
 flowchart TD
+  S0["Idea or playtest feedback"] --> S1["Grok Bot drafts options (A/B/C)<br/>with a recommendation"]
+  S1 --> S2["Maker picks one"]
+  S2 --> S3["Grok Bot writes the Linear task:<br/>acceptance criteria, file range, agent label"]
+  S3 --> A
   A["Linear task<br/>Ready + agent:codex or agent:claude"] --> B["Runner on a dedicated Windows VM<br/>picks one task at a time"]
   B --> C["Codex or Claude Code<br/>edits files only — no git"]
   C --> D["verify.ps1<br/>from origin/main"]
@@ -22,7 +26,7 @@ flowchart TD
   H --> I["Mark the task Done<br/>and ready the next one"]
 ```
 
-1. The maker writes a small Linear task (one feature or one clear change) and labels it `agent:codex` or `agent:claude`, then sets it to Ready.
+1. Grok Bot turns an idea or playtest feedback into options with a recommendation. After the maker picks one and approves the plan, Grok Bot writes small Linear tasks (one feature or one clear change) with acceptance criteria, a file range, and the `agent:codex` or `agent:claude` label, then sets the next one to Ready.
 2. The runner — Node.js on a dedicated Windows VM — claims one Ready task at a time, starts Codex or Claude Code, and keeps git operations itself.
 3. After the agent finishes, the runner checks a list of **protected paths**. If those paths were touched, it stops and does not commit, push, or open a PR. The same list is enforced again by the Hub merge API.
 4. Otherwise it runs `Tools/verify.ps1` taken from `origin/main` (not from the working branch). On failure, the agent gets one automatic fix attempt. Unity projects run compile, EditMode, and PlayMode tests.
@@ -30,6 +34,16 @@ flowchart TD
 6. Grok Bot reviews the PR against a checklist and reports to the maker (it does not comment on GitHub). Must-fix items go back to Linear as a fix request, and the task returns to Ready, at most twice. A third round is not written back; it is escalated to the maker. Concerns and reviewer-check items are reported, not auto-written as fix requests.
 7. When the review passes, the bot (or the maker) can ask Hub to merge. The merge API proceeds only if every condition holds: the merge toggle is on (task override, else project, else off), the PR is open and not a draft, there is no conflict, protected paths are untouched, and GitHub Actions CI has finished with at least one success and no failures. The merge is a merge commit pinned to the checked head SHA.
 8. After a successful merge, the reviewer marks the Linear task Done and, when the next task in the sequence is unblocked, sets it to Ready.
+
+### What Grok Bot does
+
+- Plans: turns ideas and playtest feedback into A/B/C options with a recommendation; the maker decides.
+- Writes tasks: creates Linear tasks with acceptance criteria and file ranges after the maker approves the plan.
+- Reviews every PR against the repo's checklist (dependency direction, scope, .meta files, verify result) and reports to the maker — it never comments on GitHub.
+- Sends fixes back: must-fix items become a Linear fix request and the task returns to Ready, at most twice.
+- Merges through the guarded Hub merge API only when every condition holds.
+- Keeps the loop moving: marks the task Done, links the PR, and readies the next unblocked task.
+- Reports and coordinates: a short daily progress note for the maker, and hands specialist work to other Grok Bots (for example, collecting lessons for a write-up).
 
 ### Design principles
 
