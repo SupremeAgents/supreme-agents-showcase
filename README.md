@@ -48,8 +48,6 @@ flowchart TD
 
 ![Agent Hub while Codex works on a task](assets/hub-active-run.png)
 
-<!-- TODO: screenshot of Hub dashboard during an active run -->
-
 The dashboard (Vite + React) is reachable only through Cloudflare Access. It shows active runners and their last heartbeat, the Ready queue, tasks waiting for input, PRs waiting for review, per-project merge toggles (only the maker's signed-in session can flip them), a manual pause that stops the runner from taking the next job, and a read-only audit log of toggle changes, merges, refusals, and job history.
 
 ## Results
@@ -72,7 +70,7 @@ You drive a getaway car around a single city map, pull over at shops or houses, 
 
 **[▶ Play GetAway in your browser](https://supremeagents.github.io/supreme-agents-showcase/play/)** (desktop or mobile)
 
-The first public WebGL target in the design is a free browser portal; Android is the follow-up. Store publication is out of scope for this stage. A playable WebGL build for this showcase is not up yet.
+The first public WebGL target in the design is a free browser portal; Android is the follow-up. Store publication is out of scope for this stage.
 
 ## Tech stack
 
