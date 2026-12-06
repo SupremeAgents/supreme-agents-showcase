@@ -68,7 +68,7 @@ GetAway は、縦画面（9:16）のカーチェイス強盗ゲームです。�
 
 <!-- TODO: GetAway のプレイ GIF または短い動画 -->
 
-<!-- TODO: GitHub Pages 上の遊べる WebGL ビルドへのリンク -->
+**[▶ ブラウザで GetAway を遊ぶ](https://supremeagents.github.io/supreme-agents-showcase/play/)**（PC・スマホ対応）
 
 設計上の最初の公開先は、無料のブラウザ向けポータル（WebGL）で、そのあとに Android です。この段階ではストアへの出店は対象外です。紹介用の遊べる WebGL ビルドは、まだ置いていません。
 

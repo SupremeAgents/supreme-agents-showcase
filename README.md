@@ -68,7 +68,7 @@ You drive a getaway car around a single city map, pull over at shops or houses, 
 
 <!-- TODO: GetAway gameplay GIF or short video -->
 
-<!-- TODO: link to a playable WebGL build on GitHub Pages -->
+**[▶ Play GetAway in your browser](https://supremeagents.github.io/supreme-agents-showcase/play/)** (desktop or mobile)
 
 The first public WebGL target in the design is a free browser portal; Android is the follow-up. Store publication is out of scope for this stage. A playable WebGL build for this showcase is not up yet.
 
