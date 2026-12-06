@@ -68,7 +68,7 @@ GetAway は、縦画面（9:16）のカーチェイス強盗ゲームです。�
 
 1枚の市街マップを車で走り、店や民家の前に停めて、タイミングタップのミニゲームで戦利品をトランクに積みます。トランクには容量があります。発覚すると警察とのチェイスが始まります。振り切ったあと、マップの端から離脱すると戦利品が自動で換金され、ガレージで車を強化して、また出ます。
 
-<!-- TODO: GetAway のプレイ GIF または短い動画 -->
+![GetAway のプレイ画面](assets/getaway-play.gif)
 
 **[▶ ブラウザで GetAway を遊ぶ](https://supremeagents.github.io/supreme-agents-showcase/play/)**（PC・スマホ対応）
 

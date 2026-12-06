@@ -68,7 +68,7 @@ GetAway is a portrait (9:16) car-robbery chase game for **WebGL** and **Android*
 
 You drive a getaway car around a single city map, pull over at shops or houses, and run a timing-tap minigame to steal loot into a limited trunk. Getting spotted starts a police chase. After you shake the pursuers, you leave by the map edge; loot is cashed automatically, and you spend it in the garage to upgrade the car and go out again.
 
-<!-- TODO: GetAway gameplay GIF or short video -->
+![GetAway gameplay](assets/getaway-play.gif)
 
 **[▶ Play GetAway in your browser](https://supremeagents.github.io/supreme-agents-showcase/play/)** (desktop or mobile)
 
