@@ -46,6 +46,8 @@ flowchart TD
 
 <p align="center"><em>The Agent Hub dashboard (Japanese UI) in an idle, manually paused state: no runners active, empty queue, per-project merge toggles, and an audit log.</em></p>
 
+![Agent Hub while Codex works on a task](assets/hub-active-run.png)
+
 <!-- TODO: screenshot of Hub dashboard during an active run -->
 
 The dashboard (Vite + React) is reachable only through Cloudflare Access. It shows active runners and their last heartbeat, the Ready queue, tasks waiting for input, PRs waiting for review, per-project merge toggles (only the maker's signed-in session can flip them), a manual pause that stops the runner from taking the next job, and a read-only audit log of toggle changes, merges, refusals, and job history.
