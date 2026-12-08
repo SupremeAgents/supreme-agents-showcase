@@ -86,6 +86,10 @@ You drive a getaway car around a single city map, pull over at shops or houses, 
 
 The first public WebGL target in the design is a free browser portal; Android is the follow-up. Store publication is out of scope for this stage.
 
+## Try the Unity template
+
+The Unity foundation behind GetAway is open as **[Unity AI Development Template Lite](https://github.com/SupremeAgents/unity-ai-template-lite)** (MIT): shared rules for AI agents, coding guidelines, asmdef dependency boundaries, and one-command verification with `Tools/verify.ps1`. It is the part that keeps AI-written code from breaking the project. Agent Hub itself is not included.
+
 ## Tech stack
 
 | Layer | What we use |
