@@ -86,6 +86,10 @@ GetAway は、縦画面（9:16）のカーチェイス強盗ゲームです。�
 
 設計上の最初の公開先は、無料のブラウザ向けポータル（WebGL）で、そのあとに Android です。この段階ではストアへの出店は対象外です。
 
+## Unity テンプレートを試す
+
+GetAway の土台にしている Unity のテンプレートを、**[Unity AI開発テンプレート Lite](https://github.com/SupremeAgents/unity-ai-template-lite)**（MIT）として公開しています。AI エージェント共通の作業ルール、コーディング方針、asmdef による依存の境界、`Tools/verify.ps1` によるワンコマンドの検証が入っています。AI が書いたコードでプロジェクトを壊さないための部分です。Agent Hub 本体は含みません。
+
 ## 技術スタック
 
 | 層 | 使っているもの |
